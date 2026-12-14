@@ -6,7 +6,9 @@ Classifies road photos as **damaged**, **flooded** or **good**, and overlays roa
 |---|---|
 | `train_cnn.py` | CNN baseline (TensorFlow) with per-class precision, recall and F1 |
 | `train_knn.py`, `knn_demo_eval.py` | KNN baseline on raw pixels, and a check on new images |
-| `transfer_learning/` | MobileNetV2 transfer learning and a deeper custom CNN |
+| `transfer_learning/train_mobilenetv2.py` | MobileNetV2 transfer learning |
+| `transfer_learning/train_custom_cnn.py` | Deeper custom CNN |
+| `transfer_learning/predict.py` | Classify one image with the custom CNN |
 | `segment_video_multiclass.py` | 5-class video overlay: flood, non-street, obstacle, pothole, street |
 | `segment_video_street_pothole.py` | Street and pothole overlay |
 
