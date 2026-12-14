@@ -1,0 +1,9 @@
+tensorflow
+opencv-python
+scikit-learn
+matplotlib
+seaborn
+numpy
+inference
+supervision
+shapely
